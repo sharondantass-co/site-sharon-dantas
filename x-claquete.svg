@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360"><defs>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A2A2E"/><stop offset="1" stop-color="#120A0C"/></linearGradient>
+<linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .22"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs>
+<g filter="url(#gr)">
+<rect x="20" y="130" width="380" height="216" rx="12" fill="url(#wood)" stroke="#1A0309" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="130" width="380" height="46" fill="#FFF6E6" stroke="#1A0309" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#1A0309"><path d="M60 130 H104 L84 176 H40Z"/><path d="M150 130 H194 L174 176 H130Z"/><path d="M240 130 H284 L264 176 H220Z"/><path d="M330 130 H374 L354 176 H310Z"/></g>
+<g transform="rotate(-18 24 120)"><rect x="20" y="76" width="380" height="46" rx="6" fill="#FFD23F" stroke="#1A0309" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#1A0309"><path d="M60 76 H104 L84 122 H40Z"/><path d="M150 76 H194 L174 122 H130Z"/><path d="M240 76 H284 L264 122 H220Z"/><path d="M330 76 H374 L354 122 H310Z"/></g>
+<rect x="20" y="76" width="380" height="18" fill="url(#hl)"/></g>
+<circle cx="30" cy="124" r="12" fill="#C9C2C6" stroke="#1A0309" stroke-width="4"/>
+<g stroke="#FFF6E6" stroke-width="3" opacity=".75"><path d="M40 236 H380 M40 290 H380 M210 190 V346"/></g>
+<text x="56" y="226" font-family="Arial Black,Arial" font-weight="900" font-size="28" fill="#FF5FA2">CENA</text>
+<text x="230" y="226" font-family="Arial Black,Arial" font-weight="900" font-size="28" fill="#FFD23F">TAKE</text>
+<text x="110" y="278" font-family="Caveat,cursive" font-weight="700" font-size="40" fill="#FFF6E6">01</text>
+<text x="290" y="278" font-family="Caveat,cursive" font-weight="700" font-size="40" fill="#FFF6E6">03</text>
+<text x="56" y="330" font-family="Caveat,cursive" font-weight="700" font-size="34" fill="#B6F03C">dir. Sharon Dantas</text>
+<rect x="20" y="180" width="380" height="20" fill="url(#hl)"/>
+</g></svg>
